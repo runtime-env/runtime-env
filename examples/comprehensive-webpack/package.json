@@ -22,7 +22,7 @@
   "devDependencies": {
     "@types/jest": "30.0.0",
     "@types/node": "26.6.11",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "cypress": "15.21.2",
     "html-webpack-plugin": "5.6.8",
     "jest": "30.5.2",
