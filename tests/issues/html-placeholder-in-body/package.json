@@ -6,6 +6,6 @@
     "test": "./test.sh"
   },
   "devDependencies": {
-    "vite": "8.4.0"
+    "vite": "8.4.1"
   }
 }
