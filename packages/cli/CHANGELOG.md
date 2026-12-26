@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.2.4](https://github.com/runtime-env/runtime-env/compare/cli1.2.3...cli1.2.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency chokidar to v6 ([#1027](https://github.com/runtime-env/runtime-env/issues/1027)) ([514bcef](https://github.com/runtime-env/runtime-env/commit/514bcefbfb05bbc1bf921348d4a0ce720b8fd1fb))
+* **deps:** update dependency chokidar to v6.0.1 ([#1096](https://github.com/runtime-env/runtime-env/issues/1096)) ([4c06784](https://github.com/runtime-env/runtime-env/commit/4c067849ea956b27b21ef1c59abd22c783c5be2c))
+* **deps:** update dependency commander to v15.1.0 ([#1052](https://github.com/runtime-env/runtime-env/issues/1052)) ([8e61cfc](https://github.com/runtime-env/runtime-env/commit/8e61cfccdad26d93bc69052e21e9093219a48bb5))
+* **deps:** update dependency json-schema-to-typescript to v17 ([#1126](https://github.com/runtime-env/runtime-env/issues/1126)) ([6a92ea9](https://github.com/runtime-env/runtime-env/commit/6a92ea984299628b20a7b9d5253c7e28ee5695cd))
+* **deps:** update dependency json-schema-to-typescript to v17.0.2 ([#1127](https://github.com/runtime-env/runtime-env/issues/1127)) ([9477ced](https://github.com/runtime-env/runtime-env/commit/9477cedcf1f4b9023ec5ec69b96ddb35d82baad4))
+
 ## [1.2.3](https://github.com/runtime-env/runtime-env/compare/cli1.2.2...cli1.2.3) (2026-09-23)
 
 
